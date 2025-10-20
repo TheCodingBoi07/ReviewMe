@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{ % block content %}
+ <h1>ReviewMe</h1>
+ <ul>
+    {% for movie in movies %}
+    <li>
+        <strong>{{ movie.title }}</strong> - ⭐ {{ movie.rating }}
+        <p>{{ movie.review }}</p>
+        {% if move.watched %} ✅ Watched {% else %} 🎬 To Watch {% endif %}
+    </li>
+    {% else %}
+    <li>You haven't reviewed any movies yet. Add one and share your thoughts! 😁</li>
+    {% endfor %}
+ </ul>
+ {% endblock %}

@@ -1,0 +1,22 @@
+:root {
+    --bg:#0f1217;
+    --fg: #e8eaed;
+    --accent: #4f8ef7;
+    --muted: #8a9099;
+}
+
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: system-ui, Segoe UI, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+}
+nav {
+    padding: 1rem;
+    border-bottom: 1px solid #1e232b;
+}
+a { color: var(--accent); text-decoration: none; }
+main { max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+ul { list-style: none; padding: 0; }
+li { padding: .5rem 0; border-bottom: 1px solid #1e232b; }
